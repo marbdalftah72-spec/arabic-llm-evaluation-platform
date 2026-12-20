@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arabic-llm-eval"
+version = "1.0.0"
+description = "Arabic LLM evaluation toolkit — stdlib-only benchmarking, metrics, judges, reporting and leaderboard"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+arabic-llm-eval = "arabic_llm_eval.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
